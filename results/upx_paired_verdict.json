@@ -1,0 +1,43 @@
+{
+ "spec": "SPEC v2 §3.1a (Поправка 4, заморожено 17.08.2026)",
+ "disclosure": "метрику сформульовано ПІСЛЯ того, як її числа було побачено; результат підтверджувальний на тих самих даних, не незалежний",
+ "noise_threshold": 0.0557,
+ "arms": {
+  "GAT (метод 3.1)": {
+   "unpaired": {
+    "beh_deg": 0.1195,
+    "static_deg": 0.047,
+    "verdict": "H2-FAIL"
+   },
+   "paired": {
+    "beh_deg_paired": 0.1279,
+    "beh_ci95": 0.0627,
+    "static_deg_paired": 0.0191,
+    "folds_degrading": 20,
+    "n": 25,
+    "p_nb": 0.0752,
+    "C-H2.1p": false,
+    "C-H2.2p": false,
+    "verdict": "H2p-FAIL"
+   }
+  },
+  "A' (метод 3.2)": {
+   "unpaired": {
+    "beh_deg": 0.0794,
+    "static_deg": 0.042,
+    "verdict": "H2-FAIL"
+   },
+   "paired": {
+    "beh_deg_paired": -0.0612,
+    "beh_ci95": 0.0514,
+    "static_deg_paired": 0.0161,
+    "folds_degrading": 7,
+    "n": 25,
+    "p_nb": 0.8027,
+    "C-H2.1p": true,
+    "C-H2.2p": true,
+    "verdict": "H2p-PASS"
+   }
+  }
+ }
+}
