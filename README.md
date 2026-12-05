@@ -1,14 +1,18 @@
 # Early Dropper Detection — supplementary code, data manifest and results
 
 Supplementary materials for the PhD thesis **“Methods and means of detecting
-malicious droppers in computer systems”** (O. O. Lyhun, Khmelnytskyi National
-University, 2027) and for the article *“Method for early detection of malicious
-droppers from the initial fragment of the API call sequence”* (O. O. Lyhun,
-B. O. Savenko, A. V. Boyarchuk; Scientific Bulletin of UNFU).
+malicious droppers in computer systems”** by Oleksii Lyhun (Khmelnytskyi
+National University, 2027): code of the methods, corpus manifests, frozen
+folds and the canonical per-split results behind chapter 4 and appendix В.
+The early-detection part also accompanies the article *“Method for early
+detection of malicious droppers from the initial fragment of the API call
+sequence”* (Scientific Bulletin of UNFU).
 
 Супровідні матеріали до дисертації **«Методи та засоби виявлення зловмисних
-дроперів у комп’ютерних системах»** (О. О. Лигун, ХНУ, 2027) і до статті
-«Метод раннього виявлення зловмисних дроперів за початковим фрагментом
+дроперів у комп’ютерних системах»** О. О. Лигуна (ХНУ, 2027): код методів,
+переліки корпусу, зафіксовані розбиття та канонічні результати прогонів, з яких
+сформовано розділ 4 і додаток В. Частина про раннє виявлення є також супроводом
+до статті «Метод раннього виявлення зловмисних дроперів за початковим фрагментом
 послідовності викликів API» (Науковий вісник НЛТУ України).
 
 No malware binaries or sandbox reports are distributed. The corpus is
