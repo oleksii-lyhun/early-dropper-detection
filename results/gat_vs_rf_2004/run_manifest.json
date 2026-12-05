@@ -1,0 +1,36 @@
+{
+  "timestamp_utc": "2026-07-17T11:18:56.050455+00:00",
+  "args": {
+    "samples": "samples_full.pkl",
+    "obfuscated_samples": null,
+    "dump_predictions": true,
+    "comparison_only": true,
+    "ablation_only": false,
+    "out_dir": "results_full",
+    "kfold": 5,
+    "seeds": 5,
+    "temporal_cutoff": null,
+    "epochs": 100,
+    "lr": 0.001,
+    "hidden": 64,
+    "heads": 8,
+    "dropout": 0.4,
+    "batch_size": 32,
+    "cuda": false
+  },
+  "dataset": {
+    "n_used": 2004,
+    "by_label": {
+      "malware_other": 1349,
+      "dropper": 597,
+      "benign": 58
+    },
+    "n_families": 85
+  },
+  "versions": {
+    "python": "3.13.2",
+    "torch": "2.12.1",
+    "torch_geometric": "2.8.0",
+    "sklearn": "1.9.0"
+  }
+}

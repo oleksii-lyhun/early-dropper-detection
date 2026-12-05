@@ -1,0 +1,37 @@
+{
+ "snapshot": "v3",
+ "n_folds": 25,
+ "roc_auc": 0.7151959200999201,
+ "pr_auc": 0.49428876570820324,
+ "f1_mean": 0.38170333613769314,
+ "f1_median": 0.4,
+ "fpr": 0.13443686006987432,
+ "tercile_roc_auc": {
+  "long": 0.623102,
+  "mid": 0.670931,
+  "short": 0.839829
+ },
+ "tercile_cuts": {
+  "short_max": 1301.0,
+  "mid_max": 14884.0
+ },
+ "v2_reference": {
+  "roc_auc": 0.6849,
+  "fpr": 0.25,
+  "f1_median": 0.493,
+  "tercile_roc_auc": {
+   "short": 0.7862,
+   "mid": 0.6139,
+   "long": 0.6322
+  }
+ },
+ "tercile_roc_auc_dropper_quantile_nonnormative": {
+  "long": 0.627833,
+  "mid": 0.704341,
+  "short": 0.858097
+ },
+ "tercile_cuts_dropper_quantile": {
+  "short_max": 613.3333333333333,
+  "mid_max": 7689.333333333329
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "n_twins": 149,
+ "cells": 25,
+ "noise_threshold": 0.0557,
+ "vocabulary_predicates": 26,
+ "repro_max_abs_delta": 0.0,
+ "behavioural_arm": "A' (SeqRules-L, archived aprime_v3 libraries)",
+ "beh": {
+  "mean": 0.0794,
+  "ci95": 0.0687,
+  "n": 25
+ },
+ "beh_paired": {
+  "mean": -0.0612,
+  "ci95": 0.0514,
+  "n": 25
+ },
+ "static": {
+  "mean": 0.042,
+  "ci95": 0.0615,
+  "n": 25
+ },
+ "beh_clean_auc": {
+  "mean": 0.6451,
+  "ci95": 0.0428,
+  "n": 25
+ },
+ "beh_obf_auc": {
+  "mean": 0.5657,
+  "ci95": 0.0572,
+  "n": 25
+ },
+ "flip_rate": {
+  "mean": 0.2003,
+  "ci95": 0.0527,
+  "n": 25
+ },
+ "mean_score_delta": {
+  "mean": -0.0797,
+  "ci95": 0.024,
+  "n": 25
+ },
+ "beh_minus_static": {
+  "delta": 0.0374,
+  "worse_cells": 12,
+  "n": 25,
+  "p_nb": 0.3699
+ },
+ "verdict": {
+  "behavioral_small": false,
+  "beats_static": false,
+  "verdict": "H2-FAIL"
+ },
+ "paired_SPEC_3_1a": {
+  "beh_deg_paired": -0.0612,
+  "beh_ci95_paired": 0.0514,
+  "static_deg_paired": 0.0161,
+  "verdict": {
+   "behavioral_small": true,
+   "beats_static": true,
+   "verdict": "H2p-PASS"
+  }
+ }
+}

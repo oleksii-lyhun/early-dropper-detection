@@ -1,0 +1,8 @@
+{
+  "inputs": {
+    "a_prime": "runs/repair/method_a_seqrules/aprime_v3_pred/predictions.csv",
+    "full_model": "runs/repair/v3/predictions_v3.csv"
+  },
+  "n_folds": 25,
+  "note": "описовий пост-хок аналіз; повна модель = RF (розкрито)"
+}

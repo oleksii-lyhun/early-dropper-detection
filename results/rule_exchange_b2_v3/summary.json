@@ -1,0 +1,79 @@
+{
+  "aggregates": {
+    "criteria": {
+      "C-B''1_family": {
+        "false_evict": 0.0,
+        "pass": true
+      },
+      "C-B''1_imbalanced": {
+        "false_evict": 0.0,
+        "pass": true
+      },
+      "C-B''1_random": {
+        "false_evict": 0.0,
+        "pass": true
+      },
+      "C-B''2_family": {
+        "detection": 1.0,
+        "pass": true
+      },
+      "C-B''2_imbalanced": {
+        "detection": 1.0,
+        "pass": true
+      },
+      "C-B''2_random": {
+        "detection": 1.0,
+        "pass": true
+      },
+      "C-B''3_family_recall": {
+        "bar": 0.2723,
+        "centralized_recall": 0.3026,
+        "median_node_recall": 0.2547,
+        "pass": false
+      },
+      "C-B''4_transfer": {
+        "mean_delta_auc": 0.0397,
+        "n": 197,
+        "p_nb": 0.1475,
+        "pass": false,
+        "wins": 135
+      }
+    },
+    "decision": "A\u2033 failed C-A\u20331 -> B\u2033 runs A\u2032 pipeline (v3, no collapse)",
+    "n_cells": 75
+  },
+  "comparisons": [],
+  "config": {
+    "budget_s": 18000.0,
+    "folds": "0,1,2,3,4",
+    "k_comp": 2,
+    "kappa_b": 0.8,
+    "kappa_m": 0.7,
+    "library_max": 30,
+    "max_candidates_kappa": 2500,
+    "max_candidates_level": 20000,
+    "max_gap": 5,
+    "min_families": 5,
+    "min_support": 0.1,
+    "occ_cap": 128,
+    "run_id": "b2_v3_allfolds",
+    "scenarios": "random,family,imbalanced",
+    "seeds": null,
+    "target_fpr": 0.1
+  },
+  "git_dirty": true,
+  "git_hash": "b6766e0d25a3e7b0f5ad9a70277d712f118ce2d2",
+  "intervals_95ci": {},
+  "method": "method_b_trustnet",
+  "notes": "",
+  "run_id": "b2_v3_allfolds",
+  "seeds": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "spec": "specs/SPEC_remont_metodiv_v1.md",
+  "timestamp_utc": "2026-08-14T23:18:20.517205+00:00"
+}

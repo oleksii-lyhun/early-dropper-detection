@@ -1,0 +1,39 @@
+{
+ "C-E1_vs_full": {
+  "delta": -0.0563,
+  "wins": 6,
+  "n": 25,
+  "p_nb": 0.8703,
+  "mean_early": 0.7579,
+  "mean_full": 0.8141,
+  "pass": false
+ },
+ "C-E2_earliness": {
+  "delta": -0.0047,
+  "wins": 12,
+  "n": 25,
+  "p_nb": 0.5272,
+  "mean_randK": 0.7626,
+  "pass": false
+ },
+ "C-E3_budget": {
+  "median_K": 128.0,
+  "K_distribution": {
+   "16": 7,
+   "32": 2,
+   "64": 1,
+   "128": 4,
+   "256": 11
+  },
+  "pass": false
+ },
+ "C-E4_realised": {
+  "mean_early": NaN,
+  "mean_full": NaN,
+  "delta": NaN,
+  "wins": 0,
+  "n": 0,
+  "p_nb": NaN,
+  "pass": false
+ }
+}
